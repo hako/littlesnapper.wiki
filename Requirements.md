@@ -12,4 +12,4 @@ to run littlesnapper you would need:
 
 -   A local, hosted server or vps
 
-(more detail into this soon.)
+(more details soon.)
