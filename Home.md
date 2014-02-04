@@ -16,4 +16,6 @@ This is the wiki, it's not _fully_ finished yet but you can get started below.
 
 ###[Setting Littlesnapper up!](https://github.com/hako/littlesnapper/wiki/Setting-Littlesnapper-up!)
 
+###[Setting Littlesnapper on a Raspberry Pi](https://github.com/hako/littlesnapper/wiki/Setting-up-littlesnapper-on-a-Raspberry-Pi)
+
 ###[Extending littlesnapper](https://github.com/hako/littlesnapper/wiki/Extending-littlesnapper)
