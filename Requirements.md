@@ -1,3 +1,9 @@
+Firstly you would need an **existing** **[Snapchat](http://www.snapchat.com)** account.
+
+This is to _"get past"_ Snapchat's newly implemented "**Snaptcha**" system.
+
+[I'm already working on a bypass.](https://github.com/hako/php-snapchat)
+
 to run littlesnapper you would need:
 
 -   php 5.1+
