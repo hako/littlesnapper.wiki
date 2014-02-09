@@ -16,6 +16,8 @@ to run littlesnapper you would need:
 
 -   A BERG Little Printer
 
--   A local, hosted server or vps
+-   A local or hosted server or vps
+
+  - (Your local server must have either apache or nginx installed to serve content)
 
 (more details soon.)
