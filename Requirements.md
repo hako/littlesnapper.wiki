@@ -18,9 +18,9 @@ to run littlesnapper you would need:
 
 -   mcrypt
 
--   A [http://littleprinter.com](BERG Little Printer)
+-   A [BERG Little Printer](http://littleprinter.com)
 
--   A local or hosted server or vps
+-   A local or hosted server or VPS
 
 
   - (Your local server must have either apache or nginx installed to serve content)
