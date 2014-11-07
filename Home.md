@@ -1,4 +1,4 @@
-![](https://raw2.github.com/hako/littlesnapper/master/img/logo.PNG)
+![https://hako.github.io/littlesnapper](https://raw.githubusercontent.com/hako/littlesnapper/master/img/logo.PNG)
 
 #### a tool to capture and print snapchat pictures to a connected inkless [BERG Little Printer](http://bergcloud.com/littleprinter/).
 
