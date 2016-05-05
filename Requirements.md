@@ -2,9 +2,7 @@ Firstly you would need an **existing** **[Snapchat](http://www.snapchat.com)** a
 
 This is to _"get past"_ Snapchat's newly implemented "**Snaptcha**" system.
 
-[I'm already working on a bypass for PHP](https://github.com/hako/php-snapchat)
-
-and wrote a [blogpost](http://www.hakobaito.co.uk/b/bypassing-snaptcha) about it.
+I wrote a [blogpost](http://www.hakobaito.co.uk/b/bypassing-snaptcha) about it.
 
 (if you're interested, you can see [NemOry's proven solution here.](https://gist.github.com/hako/8863251#file-sntcha-txt))
 
