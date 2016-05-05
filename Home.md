@@ -1,6 +1,6 @@
 ![https://hako.github.io/littlesnapper](https://raw.githubusercontent.com/hako/littlesnapper/master/img/logo.PNG)
 
-#### a tool to capture and print snapchat pictures to a connected inkless [BERG Little Printer](http://bergcloud.com/littleprinter/).
+#### A tool to capture and print snapchat pictures to a connected inkless [BERG Little Printer](http://bergcloud.com/littleprinter/).
 
 littlesnapper captures unread snapchat images, hosts the image for 45 seconds to allow the little printer to parse and print the image and then deletes it.  
 
